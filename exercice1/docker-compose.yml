@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-prix_marches}
+      POSTGRES_USER: ${POSTGRES_USER:-data_engineer}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Renseigner POSTGRES_PASSWORD dans .env}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  ingestion:
+    build: .
+    environment:
+      PGHOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-prix_marches}
+      POSTGRES_USER: ${POSTGRES_USER:-data_engineer}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Renseigner POSTGRES_PASSWORD dans .env}
+      AS_OF_DATE: ${AS_OF_DATE:-2026-12-16}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./inbox:/inbox:ro
+      - ../donnees/exercice1_prix_marches:/data:ro
+      - ./tests:/app/tests:ro
+volumes:
+  db_data:

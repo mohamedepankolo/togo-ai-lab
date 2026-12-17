@@ -1,0 +1,42 @@
+services:
+  init:
+    build: .
+    command: ["python","src/pipeline.py","init"]
+    volumes: &volumes
+      - state:/state
+      - ../donnees/exercice2_paiements_eservices:/data:ro
+      - ./results:/results
+  worker:
+    build: .
+    command: ["python","-u","src/pipeline.py","worker"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    restart: "no"
+    volumes: *volumes
+  moniteur:
+    build: .
+    command: ["python","-u","src/pipeline.py","monitor","--interval","15"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    volumes: *volumes
+  simulateur:
+    build: .
+    profiles: ["outils"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    command: ["python","-u","src/pipeline.py","simulate","--rate","500"]
+    volumes: *volumes
+  cli:
+    build: .
+    profiles: ["outils"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    entrypoint: ["python","src/pipeline.py"]
+    command: ["report"]
+    volumes: *volumes
+volumes:
+  state:

@@ -1,0 +1,9 @@
+service_code,libelle,montant_reference_xof
+CJ-B3,Bulletin n°3 du casier judiciaire,2000
+CNAT,Certificat de nationalité,5000
+CNI,Carte nationale d'identité (CNIB),5000
+PASS,Passeport ordinaire,50000
+PERMIS,Duplicata de permis de conduire,15000
+ACTE-N,Copie intégrale d'acte de naissance,1000
+VIGN,Vignette automobile,25000
+EVISA,Visa électronique,20000

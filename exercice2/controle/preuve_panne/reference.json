@@ -1,0 +1,145 @@
+{
+  "messages": [
+    {
+      "statut": "accepte",
+      "n": 78450
+    },
+    {
+      "statut": "doublon",
+      "n": 2353
+    },
+    {
+      "statut": "rejete",
+      "n": 323
+    }
+  ],
+  "rejets": [
+    {
+      "motif": "json_illisible",
+      "n": 263
+    },
+    {
+      "motif": "objet_json_attendu",
+      "n": 60
+    }
+  ],
+  "transactions": [
+    {
+      "etat": "ECHOUE",
+      "n": 3270
+    },
+    {
+      "etat": "INITIE",
+      "n": 2030
+    },
+    {
+      "etat": "REMBOURSE",
+      "n": 386
+    },
+    {
+      "etat": "REUSSI",
+      "n": 34361
+    }
+  ],
+  "encaissements": [
+    {
+      "canal": "CARTE",
+      "n": 5219,
+      "montant_net": 43278000
+    },
+    {
+      "canal": "FLOOZ",
+      "n": 13120,
+      "montant_net": 112900500
+    },
+    {
+      "canal": "TMONEY",
+      "n": 16022,
+      "montant_net": 132704500
+    }
+  ],
+  "montant_net_total": 288883000,
+  "ecarts_montant": 159,
+  "region_absente_evenements": 3843,
+  "alertes_points": 108,
+  "episodes": [
+    {
+      "canal": "FLOOZ",
+      "premier_signal_utc": "2026-11-18T14:13:42.471Z",
+      "dernier_signal_utc": "2026-11-18T15:38:31.908Z",
+      "points": 82,
+      "taux_max_pct": 88.89,
+      "max_termines": 22
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-01T09:25:05.000Z",
+      "dernier_signal_utc": "2026-11-01T09:25:05.000Z",
+      "points": 1,
+      "taux_max_pct": 41.67,
+      "max_termines": 12
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-06T12:20:25.000Z",
+      "dernier_signal_utc": "2026-11-06T12:23:47.000Z",
+      "points": 3,
+      "taux_max_pct": 45.45,
+      "max_termines": 12
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-14T09:34:17.000Z",
+      "dernier_signal_utc": "2026-11-14T09:34:17.000Z",
+      "points": 1,
+      "taux_max_pct": 41.67,
+      "max_termines": 12
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-17T17:23:03.032Z",
+      "dernier_signal_utc": "2026-11-17T17:23:03.032Z",
+      "points": 1,
+      "taux_max_pct": 42.86,
+      "max_termines": 14
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-18T14:36:52.825Z",
+      "dernier_signal_utc": "2026-11-18T14:39:06.410Z",
+      "points": 7,
+      "taux_max_pct": 50.0,
+      "max_termines": 14
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-22T13:02:47.382Z",
+      "dernier_signal_utc": "2026-11-22T13:12:03.298Z",
+      "points": 6,
+      "taux_max_pct": 50.0,
+      "max_termines": 12
+    },
+    {
+      "canal": "TMONEY",
+      "premier_signal_utc": "2026-11-24T11:12:25.000Z",
+      "dernier_signal_utc": "2026-11-24T11:18:40.640Z",
+      "points": 7,
+      "taux_max_pct": 54.55,
+      "max_termines": 14
+    }
+  ],
+  "rapprochement_tmoney": {
+    "lignes_operateur": 16141,
+    "transactions_operateur": 16141,
+    "transactions_plateforme": 16209,
+    "concordants": 16122,
+    "montant_different": 6,
+    "operateur_seul": 13,
+    "plateforme_seule": 81
+  },
+  "sha256_events": "cb2723f8ce043535b67dc5fa166e06c35d8046f47ee78a760daa05411ec26c12",
+  "sha256_transactions": "ce1a0909d3eed64b8ba264ce15b156419a03255cd9ef038c1d4b84d789388a8b",
+  "sha256_v_indicateurs_15min": "9057190869559c59bbdb45891bd4071b3966ecbb8bae536ba90fa27a88816092",
+  "sha256_v_alertes": "8f42cdde25bd21f6a132a1877f772946abdae8417e1c5a4baf0ef5f3eea4225e",
+  "sha256_raw_statuts": "a2a92d9f23124e60ad784cb925a670e3757dd4f76f4cffe0d4c2e44dfa90af8d"
+}

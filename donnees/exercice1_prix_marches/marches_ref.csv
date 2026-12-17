@@ -1,0 +1,31 @@
+code_marche,nom_marche,prefecture,region
+LOM-01,Adawlato (Grand Marché),Golfe,Grand Lomé
+LOM-02,Hédzranawoé,Golfe,Grand Lomé
+LOM-03,Bè,Golfe,Grand Lomé
+LOM-04,Agoè-Assiyéyé,Agoè-Nyivé,Grand Lomé
+LOM-05,Adidogomé,Golfe,Grand Lomé
+MAR-01,Tsévié,Zio,Maritime
+MAR-02,Aného,Lacs,Maritime
+MAR-03,Vogan,Vo,Maritime
+MAR-04,Tabligbo,Yoto,Maritime
+MAR-05,Kévé,Avé,Maritime
+PLA-01,Kpalimé,Kloto,Plateaux
+PLA-02,Atakpamé,Ogou,Plateaux
+PLA-03,Notsé,Haho,Plateaux
+PLA-04,Badou,Wawa,Plateaux
+PLA-05,Anié,Anié,Plateaux
+CEN-01,Sokodé,Tchaoudjo,Centrale
+CEN-02,Tchamba,Tchamba,Centrale
+CEN-03,Sotouboua,Sotouboua,Centrale
+CEN-04,Blitta,Blitta,Centrale
+KAR-01,Kara,Kozah,Kara
+KAR-02,Bafilo,Assoli,Kara
+KAR-03,Niamtougou,Doufelgou,Kara
+KAR-04,Bassar,Bassar,Kara
+KAR-05,Kandé,Kéran,Kara
+KAR-06,Guérin-Kouka,Dankpen,Kara
+SAV-01,Dapaong,Tône,Savanes
+SAV-02,Mango,Oti,Savanes
+SAV-03,Cinkassé,Cinkassé,Savanes
+SAV-04,Tandjouaré,Tandjouaré,Savanes
+SAV-05,Mandouri,Kpendjal,Savanes

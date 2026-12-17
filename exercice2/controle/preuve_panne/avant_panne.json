@@ -1,0 +1,18 @@
+[
+  {
+    "statut": "accepte",
+    "n": 8419
+  },
+  {
+    "statut": "doublon",
+    "n": 238
+  },
+  {
+    "statut": "pending",
+    "n": 200
+  },
+  {
+    "statut": "rejete",
+    "n": 43
+  }
+]

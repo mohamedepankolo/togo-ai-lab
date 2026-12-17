@@ -1,0 +1,10 @@
+.env
+**/.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+exercice1/inbox/*.csv
+exercice2/results/

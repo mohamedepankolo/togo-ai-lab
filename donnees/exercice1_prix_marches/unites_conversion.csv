@@ -1,0 +1,13 @@
+produit,unite,quantite_equivalente,unite_reference
+*,kg,1,kg
+*,sac 50 kg,50,kg
+*,sac 100 kg,100,kg
+Maïs,bol,2.5,kg
+Sorgho,bol,2.4,kg
+Mil,bol,2.4,kg
+Riz importé,bol,2.8,kg
+Riz local,bol,2.7,kg
+Haricot (niébé),bol,2.6,kg
+Gari,bol,1.8,kg
+Huile de palme,litre,1,l
+Huile de palme,bidon 20 l,20,l

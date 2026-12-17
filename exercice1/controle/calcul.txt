@@ -1,0 +1,6 @@
+{"fichier": "releves_prix_2026-10.csv", "lues": 1284, "insere": 1222, "rejete": 29, "obsolete": 7, "doublon": 18, "maj": 8, "rejets": {"date_invalide": 9, "prix_invalide": 8, "unite_non_convertible": 2, "produit_hors_perimetre": 4, "prix_aberrant": 3, "marche_inconnu": 2, "date_future": 1}, "valides_cumules": 1222}
+{"fichier": "releves_prix_2026-11.csv", "lues": 1230, "insere": 1172, "rejete": 40, "doublon": 18, "rejets": {"unite_non_convertible": 2, "date_invalide": 8, "marche_inconnu": 10, "produit_hors_perimetre": 2, "prix_invalide": 9, "prix_aberrant": 5, "date_future": 4}, "valides_cumules": 2394}
+{"fichier": "releves_prix_2026-12.csv", "lues": 694, "insere": 606, "maj": 60, "rejete": 19, "doublon": 9, "rejets": {"prix_aberrant": 6, "marche_inconnu": 5, "produit_hors_perimetre": 2, "date_future": 2, "prix_invalide": 3, "date_invalide": 1}, "valides_cumules": 3000}
+10 129 238.000000
+11 124 222.050000
+12 58 216.000000
